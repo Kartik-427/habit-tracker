@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment secrets
+.env
+.env.local
+*.env
+backend/.env
+client/.env
+
+# Build outputs
+client/dist/
+dist/
+
+# Logs & System files
+npm-debug.log*
+.DS_Store
+*.log

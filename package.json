@@ -1,0 +1,11 @@
+{
+  "name": "habit-flow",
+  "private": true,
+  "scripts": {
+    "test": "vitest run --globals"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.6",
+    "vitest": "^3.0.5"
+  }
+}
